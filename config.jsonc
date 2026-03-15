@@ -1,0 +1,80 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/logos/lambda.txt",
+    "color": { "1": "yellow" },
+    "padding": {
+      "top": 2,
+      "right": 2
+    }
+  },
+  "display": {
+    "separator": "  ->  ",
+    "color": {
+      "keys": "red"
+    }
+  },
+  "modules": [
+    {
+      "type": "title",
+      "color": {
+        "user": "yellow",
+        "at": "yellow",
+        "host": "yellow"
+      }
+    },
+    "separator",
+    {
+      "type": "os",
+      "key": "İşletim Sistemi"
+    },
+    {
+      "type": "host",
+      "key": "Bilgisayar"
+    },
+    {
+      "type": "kernel",
+      "key": "Linux Çekirdeği"
+    },
+    {
+      "type": "uptime",
+      "key": "Çalışma Süresi",
+      "format": "{2} saat, {3} dakika"
+    },
+    {
+      "type": "packages",
+      "key": "Yüklü Paketler"
+    },
+    {
+      "type": "shell",
+      "key": "Uçbirim Kabuğu"
+    },
+    {
+      "type": "terminal",
+      "key": "Uçbirim"
+    },
+    {
+      "type": "cpu",
+      "key": "İşlemci"
+    },
+    {
+      "type": "gpu",
+      "key": "Ekran Kartı"
+    },
+    {
+      "type": "memory",
+      "key": "Bellek"
+    },
+    {
+      "type": "swap",
+      "key": "Swap / ZRAM"
+    },
+    {
+      "type": "disk",
+      "key": "Depolama"
+    },
+    "break",
+    "colors"
+  ]
+}
